@@ -1,3 +1,5 @@
+##数据来源 api.vvhan.com 域名直接解析不到优选IP，失效了，该方法需要自己有一个运行脚本的服务器，脚本定时往DNSPod修改Ipv4 和 Ipv6 解析记录
+
 # CloudflareIP-dnspod-ddns
 
 Cloudflare 优选 IP，并通过 dnspod 自动切换，15 分钟更新一次
